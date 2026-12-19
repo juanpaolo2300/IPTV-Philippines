@@ -160,7 +160,7 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 
 Link to IPTV PH M3U
 ```
-https://raw.githubusercontent.com/paolofajilagutan/IPTV-Philippines/refs/heads/main/PH.m3u
+https://raw.githubusercontent.com/juanpaolo2300/IPTV-Philippines/refs/heads/main/PH.m3u?token=GHSAT0AAAAAAEU3XJHC6H6AKTAYB7SJEOQ42ZGT7LQ
 ```
 
 - Credits to All the Sources of the Working Philippines m3u Links

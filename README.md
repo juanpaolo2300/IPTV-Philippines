@@ -94,6 +94,7 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * NBA TV
 * Premier Sports
 * Premier Sports 2
+* Blast Movies
 * TAP TV
 * TAP Egde
 * TAP Silog

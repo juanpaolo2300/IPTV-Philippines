@@ -138,6 +138,15 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 </details>
 
 <details>
+<summary><strong>Philippine Global Channel</strong></summary>
+
+**Philippines Global Channel List**
+* Cinemo Global
+* Cinema One
+
+</details>
+
+<details>
 <summary><strong>Philippine Radio Station</strong></summary>
 
 * 89.1 AWR Manila

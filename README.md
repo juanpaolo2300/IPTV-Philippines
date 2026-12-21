@@ -138,6 +138,85 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 </details>
 
 <details>
+<summary><strong> Philippine Cignal Channel</strong></summary>
+
+**Philippines Asia Cignal Channel List**
+* BBC Lifestyle
+* Bilyonaryo News Channel
+* RPTV HD
+* Hits Now
+* TV Maria
+* Lotus Macau
+* TVN Movie
+* DreamWorks (Tagalized)
+* TVN Premier
+* Kapatid Channel
+* Global Trekker
+* CGTN
+* NBA TV Philippines
+* TV5 HD
+* TV5
+* Cartoon Network HD
+* CNN
+* A2Z
+* DreamWorks HD
+* Animal Planet
+* SPOTV HD
+* PTV 4
+* Premier Sports HD
+* Rock Extreme
+* Tap Sports
+* BBC Earth HD
+* One Sports Plus HD
+* SPOTV 2 HD
+* Rock Entertainment
+* Discovery Channel
+* CCTV 4
+* PBA Rush HD
+* Arirang
+* KBS World
+* One News HD
+* KIX HD
+* Lifetime
+* BBC World News
+* HGTV HD
+* UAAP Varsity Channel
+* Travel Channel
+* Premier Sports 2 HD
+* Hits HD
+* Al Jazeera
+* One PH
+* Food Network HD
+* DepEd TV
+* History HD
+* Fashion TV HD
+* Cinema One Pinoy
+* Bloomberg
+* NHK World Japan
+* Asian Food Network
+* One Sports HD
+* Nick Jr.
+* Warner TV HD
+* Animax
+* IBC 13
+* AXN
+* TAP Movies HD
+* Moonbug Kids
+* France 24
+* Hits Movies
+* Channel News Asia
+* Thrill
+* Crime & Investigation
+* Knowledge Channel
+* TV5 Monde
+* Nickelodeon
+* Studio Universal
+* NCAA NXT
+* Abante News TV
+
+</details>
+
+<details>
 <summary><strong>Philippine Global Channel</strong></summary>
 
 **Philippines Global Channel List**
@@ -175,6 +254,10 @@ https://raw.githubusercontent.com/juanpaolo2300/IPTV-Philippines/refs/heads/main
 Link to IPTV PH Global M3U
 ```
 https://raw.githubusercontent.com/juanpaolo2300/IPTV-Philippines/refs/heads/main/PH%20Global.m3u
+```
+Link to IPTV PH Cignal M3U
+```
+https://raw.githubusercontent.com/juanpaolo2300/IPTV-Philippines/refs/heads/main/PH%20Cignal.m3u
 ```
 
 - Credits to All the Sources of the Working Philippines m3u Links

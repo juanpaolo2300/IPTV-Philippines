@@ -172,7 +172,7 @@ Link to IPTV PH M3U
 ```
 https://raw.githubusercontent.com/juanpaolo2300/IPTV-Philippines/refs/heads/main/PH.m3u
 ```
-Link to IPTV PH M3U
+Link to IPTV PH Global M3U
 ```
 https://raw.githubusercontent.com/juanpaolo2300/IPTV-Philippines/refs/heads/main/PH%20Global.m3u
 ```

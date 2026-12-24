@@ -222,6 +222,7 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 **Philippines Global Channel List**
 * Cinemo Global
 * Cinema One Global
+* The Filipino Channel
 
 </details>
 

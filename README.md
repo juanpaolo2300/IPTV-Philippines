@@ -82,6 +82,7 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * Thrillers
 * Bein Sports Xtra
 * Movie Sphere
+* AXN
 * 3ABN
 * 3ABN Kids
 * Blues TV
@@ -150,7 +151,6 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * Lotus Macau
 * TVN Movie
 * DreamWorks (Tagalized)
-* TVN Premier
 * Kapatid Channel
 * Global Trekker
 * CGTN
@@ -161,7 +161,6 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * CNN
 * A2Z
 * DreamWorks HD
-* Animal Planet
 * SPOTV HD
 * PTV 4
 * Premier Sports HD
@@ -178,16 +177,13 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * KBS World
 * One News HD
 * KIX HD
-* Lifetime
 * BBC World News
 * HGTV HD
 * UAAP Varsity Channel
-* Travel Channel
 * Premier Sports 2 HD
 * Hits HD
 * Al Jazeera
 * One PH
-* Food Network HD
 * DepEd TV
 * History HD
 * Fashion TV HD
@@ -197,7 +193,6 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * Asian Food Network
 * One Sports HD
 * Nick Jr.
-* Warner TV HD
 * Animax
 * IBC 13
 * AXN

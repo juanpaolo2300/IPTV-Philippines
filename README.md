@@ -74,8 +74,9 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * NHK World Japan
 * NHK BS
 * France 24
-* Bloomberg Asia
+* Bloomberg TV
 * BBC News
+* BBC Earth
 * CGTN Documentary
 * CGTN Channel
 * CCTN 47
@@ -95,6 +96,7 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * NBA TV
 * Premier Sports
 * Premier Sports 2
+* Premier Football
 * Blast Movies
 * Blast Sports
 * TAP TV
@@ -126,16 +128,18 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * Thrill
 * WION News
 * KIX TV
-* SEA Today
+* The Aquarium Channel
 * BS Premium
 * Rai Italia
 * Fashion One
 * Global Fashion Channel
 * InTravel
 * TBN Asia
-* Lotus Macao
+* Lotus Macau
 * Good TV
 * Phoenix Chinese Channel
+* Animal Planet
+* HGTV
 
 </details>
 
